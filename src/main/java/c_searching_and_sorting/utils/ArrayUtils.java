@@ -49,10 +49,10 @@ public class ArrayUtils {
         while(start <= end){
             int mid = start + (end - start) / 2;
 
-            int comparison = target.compareTo(data[mid]);
+            int comparison = data[mid].compareTo(target);
             if(comparison == 0){
                 return mid;
-            }else if(comparison < 0){
+            }else if(comparison > 0){
                 end = mid-1;
             }else{
                 start = mid+1;
@@ -60,5 +60,66 @@ public class ArrayUtils {
         }
 
         return -1;
+    }
+
+    public static void bubblesort(int [] data){
+        nullValidateArray(data);
+
+        for (int i = 0; i < data.length-1; i++) {
+            for (int j = 0; j < data.length-1-i; j++) {
+                if(data[j] > data[j+1]){
+                    swap(data, j, j+1);
+                }
+            }
+        }
+    }
+
+    private static void nullValidateArray(int[] data) {
+        if(data == null){
+            throw new IllegalArgumentException("Cannot sort a null array");
+        }
+    }
+
+    private static void swap(int [] data, int indexA, int indexB){
+        int temp = data[indexA];
+        data[indexA] = data[indexB];
+        data[indexB] = temp;
+    }
+
+    public static void optimisedBubblesort(int [] data){
+        nullValidateArray(data);
+
+        boolean swapped;
+        for (int i = 0; i < data.length-1; i++) {
+            swapped = false;
+            for (int j = 0; j < data.length - 1 - i; j++) {
+                if (data[j] > data[j + 1]) {
+                    swap(data, j, j + 1);
+                    swapped = true;
+                }
+            }
+            if(!swapped){
+                break;
+            }
+        }
+    }
+
+    public static void selectionSort(int [] data){
+        nullValidateArray(data);
+
+        for (int i = 0; i < data.length - 1; i++) {
+            int minPos = i;
+            int min = data[minPos];
+
+            for (int j = i+1; j < data.length; j++) {
+                if(data[j] < min){
+                    min = data[j];
+                    minPos = j;
+                }
+            }
+            if(minPos != i) {
+                swap(data, i, minPos);
+            }
+        }
     }
 }
