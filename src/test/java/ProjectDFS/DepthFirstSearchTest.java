@@ -4,14 +4,12 @@ import static org.junit.jupiter.api.Assertions.*;
 
 public class DepthFirstSearchTest {
 
-    //tests searching an empty tree
+    //Tests searching an empty tree
     @Test
     public void testEmptyTree() {
-
         //Creates a DFS Object
         DepthFirstSearch dfs = new DepthFirstSearch();
-
-        //checks that searching an empty tree returns false
+        //Checks that searching an empty tree returns false
         assertFalse(dfs.search(null, 50));
     }
 
@@ -22,7 +20,7 @@ public class DepthFirstSearchTest {
         Node root = new Node(10);
         //Creates a DFS object
         DepthFirstSearch dfs = new DepthFirstSearch();
-        //checks that the root value is found
+        //Checks that the root value is found
         assertTrue(dfs.search(root, 10));
     }
 
@@ -33,7 +31,7 @@ public class DepthFirstSearchTest {
         Node root = new Node(10);
         //Creates the left child
         root.left = new Node(20);
-        //creates a DFS object
+        //Creates a DFS object
         DepthFirstSearch dfs = new DepthFirstSearch();
         //Checks that the left child is found
         assertTrue(dfs.search(root, 20));
@@ -47,24 +45,39 @@ public class DepthFirstSearchTest {
         //Creates the left and right children
         root.left = new Node(20);
         root.right = new Node(30);
-        //reates a DFS object
+        //Creates a DFS object
         DepthFirstSearch dfs = new DepthFirstSearch();
         //Checks that the right child is found
         assertTrue(dfs.search(root, 30));
     }
 
-    //Tests searching for a deper node
+    //Tests searching for a deeper node
     @Test
     public void testDeeperNode() {
         //Creates the root node
         Node root = new Node(10);
-        //  reates the left child
+        //Creates the left child
         root.left = new Node(20);
         //Creates a deeper node
         root.left.left = new Node(40);
-        //creates a DFS object
+        //Creates a DFS object
         DepthFirstSearch dfs = new DepthFirstSearch();
         //Checks that the deeper node is found
         assertTrue(dfs.search(root, 40));
     }
+
+    //Test searching for a value that does not exist
+    @Test
+    public void testValueNotFound() {
+        //Creates the root node
+        Node root = new Node(10);
+        //Creates the left and right children
+        root.left = new Node(20);
+        root.right = new Node(30);
+        //Creates a DFS object
+        DepthFirstSearch dfs = new DepthFirstSearch();
+        //Checks that a missing value returns false
+        assertFalse(dfs.search(root, 100));
+    }
+
 }
