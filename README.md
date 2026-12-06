@@ -12,3 +12,16 @@ It looks at each branch as far as possible before backtracking and looking at an
 
 For this project, I focused on DFS using a binary tree and recursion.
 
+_**How it works**_
+
+1. Start at the root node.
+
+2. Check if the current node is empty.
+
+3. Check if the current node contains the target value.
+
+4. Search the left branch.
+
+5. If the target has not been found, search the right branch.
+
+6. Return true if the target is found otherwise false.
