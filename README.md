@@ -42,5 +42,5 @@ The results are displayed in the console to demonstrate the behaviour of the alg
 
 DepthFirstSearchTest.java file contains 6 JUnit tests used to check that the DFS works correctly in different situations. 
 This includes searching an empty tree, finding the root node, finding the left and right children, finding a deeper node and searhing for a value that doesn't exist. 
-All 6 tests passed sucessfully.
+All 6 tests passed successfully.
 
