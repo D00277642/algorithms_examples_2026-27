@@ -44,3 +44,20 @@ DepthFirstSearchTest.java file contains 6 JUnit tests used to check that the DFS
 This includes searching an empty tree, finding the root node, finding the left and right children, finding a deeper node and searhing for a value that doesn't exist. 
 All 6 tests passed successfully.
 
+_**Demostration of DFS**_
+
+The binary tree used in my implementation contains seven nodes.
+
+              10
+           /      \
+          20      30
+         /  \    /  \
+        40  50  60  70
+
+When you're searching for 50, DFS visits these nodes:
+10 -> 20 -> 40 -> 50
+
+The algorithm should return true because the value exists.
+
+When searching for 100, the algorithm searches the entire tree and returns false because it doesn't exist.
+
