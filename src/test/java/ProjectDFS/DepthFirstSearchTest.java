@@ -52,4 +52,19 @@ public class DepthFirstSearchTest {
         //Checks that the right child is found
         assertTrue(dfs.search(root, 30));
     }
+
+    //Tests searching for a deper node
+    @Test
+    public void testDeeperNode() {
+        //Creates the root node
+        Node root = new Node(10);
+        //  reates the left child
+        root.left = new Node(20);
+        //Creates a deeper node
+        root.left.left = new Node(40);
+        //creates a DFS object
+        DepthFirstSearch dfs = new DepthFirstSearch();
+        //Checks that the deeper node is found
+        assertTrue(dfs.search(root, 40));
+    }
 }
