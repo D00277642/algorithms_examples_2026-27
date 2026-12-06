@@ -61,3 +61,20 @@ The algorithm should return true because the value exists.
 
 When searching for 100, the algorithm searches the entire tree and returns false because it doesn't exist.
 
+_**How to Run**_
+
+1. Clone the GitHub repository.
+
+2. Open the project in IntelliJ IDEA.
+
+3. Reload the Maven dependencies.
+
+4. Open TestingDFS.java.
+
+5. Run the main method.
+
+_**Expected Output**_
+
+Search for 50 return true
+
+Search for 100 return false
