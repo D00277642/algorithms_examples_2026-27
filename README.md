@@ -25,3 +25,22 @@ _**How it works**_
 5. If the target has not been found, search the right branch.
 
 6. Return true if the target is found otherwise false.
+
+_**What My Files Do**_
+
+Node.java creates the individual nodes for the binary tree. 
+Each node stores an integer value and contains references to its left and right children. 
+It also contains a constructur that sets the value when a new node is created.
+
+DepthFirstSearch.java file contains the main recursive DFS algorithm. 
+It checks the current node for the target value before searching the left branch and then the right branch.
+It returns true if the value is found and false if the value doesn't exist.
+
+TestingDFS.java demonstrates how the DFS algorithm works using a simple binary tree with seven nodes inside. 
+It searches for 2 different values, one that exists in the tree and one that doesn't. 
+The results are displayed in the console to demonstrate the behaviour of the algorithm.
+
+DepthFirstSearchTest.java file contains 6 JUnit tests used to check that the DFS works correctly in different situations. 
+This includes searching an empty tree, finding the root node, finding the left and right children, finding a deeper node and searhing for a value that doesn't exist. 
+All 6 tests passed sucessfully.
+
