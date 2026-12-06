@@ -78,3 +78,25 @@ _**Expected Output**_
 Search for 50 return true
 
 Search for 100 return false
+
+_**Testing**_
+
+I used JUnit to test the behaviour of my DFS implementation.
+
+These tests were completed:
+
+* Searching an empty tree.
+
+* Searching for the root node.
+
+* Searching for the left child.
+
+* Searching for the right child.
+
+* Searching for a deeper node.
+
+* Searching for a value that does not exist.
+
+All 6 Junit tests passed.
+
+To run the tests, you've to open DepthFirstSearchTest.java and run the test class in IntelliJ.
