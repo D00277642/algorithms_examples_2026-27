@@ -25,4 +25,17 @@ public class DepthFirstSearchTest {
         //checks that the root value is found
         assertTrue(dfs.search(root, 10));
     }
+
+    //Tests searching the left child
+    @Test
+    public void testLeftChild() {
+        //Creates the root node
+        Node root = new Node(10);
+        //Creates the left child
+        root.left = new Node(20);
+        //creates a DFS object
+        DepthFirstSearch dfs = new DepthFirstSearch();
+        //Checks that the left child is found
+        assertTrue(dfs.search(root, 20));
+    }
 }
