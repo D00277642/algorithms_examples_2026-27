@@ -100,3 +100,12 @@ These tests were completed:
 All 6 Junit tests passed.
 
 To run the tests, you've to open DepthFirstSearchTest.java and run the test class in IntelliJ.
+
+Time Complexity
+
+The best case is O(1) because the target is found at the root node
+
+The average case is O(n) assuming the target is equally likely to be at any node, about half the nodes are checked on average. 
+
+Finally, the worst case complexity is O(n) because every node must be checked.
+
