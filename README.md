@@ -125,3 +125,16 @@ More additional memory is required because the tree can have as many levels as n
 DFS uses recursion, which means that method calls are stored on the call stack. The deeper the algorithm travels into the tree, the more memory is required to store these calls.
 
 In the worst case, the space complexity is O(n).
+
+_**Advantages**_
+
+* It's simple to implement using recursion.
+* Can stop searching once the target is found.
+* Useful for exploring deep branches.
+* Uses relatively little additional memory for balanced binary trees.
+
+_**Disadvantages**_
+
+* May search unnecessary branches before finding the target
+* Very deep trees can cause a stack overflow.
+* 
