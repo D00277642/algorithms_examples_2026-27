@@ -143,3 +143,27 @@ _**Real-World Uses**_
 * Searching through folders and files.
 * Exploring possible paths.
 * Detecting cycles in graphs using additional tracking.
+
+_**References**_
+
+W3Schools -
+https://www.w3schools.com/dsa/dsa_algo_graphs_traversal.php
+
+Programiz -
+https://www.programiz.com/dsa/graph-dfs
+
+Codecademy -
+https://www.codecademy.com/article/depth-first-search-dfs-algorithm
+
+GeeksforGeeks -
+https://www.geeksforgeeks.org/artificial-intelligence/depth-first-search-dfs-for-artificial-intelligence/
+
+_**AI Useage**_
+
+I used Chatgpt and a bit of copilot fo explain why i need parts of code - the function of it interms of DFS.
+
+It helped me know what JUnit tests I needed to create.
+
+I used copilot to help debug tests that didn't pass.
+
+I also created a gif with chatgpt like my data structure one to help understand DFS visually as I reaaly liked that one last time.
