@@ -101,7 +101,7 @@ All 6 Junit tests passed.
 
 To run the tests, you've to open DepthFirstSearchTest.java and run the test class in IntelliJ.
 
-Time Complexity
+_**Time Complexity**_
 
 The best case is O(1) because the target is found at the root node
 
@@ -109,3 +109,19 @@ The average case is O(n) assuming the target is equally likely to be at any node
 
 Finally, the worst case complexity is O(n) because every node must be checked.
 
+
+_**Space Complexity**_
+
+The space complexity of recursive DFS depends on its structure and height of the tree.
+
+Balanced tree is O(log n).
+
+Less additional memory is required because the tree has fewer levels
+
+Skewed tree is O(n)
+
+More additional memory is required because the tree can have as many levels as nodes.
+
+DFS uses recursion, which means that method calls are stored on the call stack. The deeper the algorithm travels into the tree, the more memory is required to store these calls.
+
+In the worst case, the space complexity is O(n).
