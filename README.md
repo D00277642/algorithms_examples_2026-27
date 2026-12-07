@@ -137,4 +137,9 @@ _**Disadvantages**_
 
 * May search unnecessary branches before finding the target
 * Very deep trees can cause a stack overflow.
-* 
+
+_**Real-World Uses**_
+
+* Searching through folders and files.
+* Exploring possible paths.
+* Detecting cycles in graphs using additional tracking.
